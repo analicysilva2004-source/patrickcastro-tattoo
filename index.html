@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio — Tatuagens do Patrick</title>
+  <style>
+    :root {
+      --bg: #1c1c1c;
+      --accent: #9b59b6;
+      --text: #e9e9ee;
+      --hover: #c39bd3;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: var(--accent);
+      margin-bottom: 10px;
+      text-align: center;
+      font-size: 2.5rem;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { text-shadow: 0 0 10px var(--accent); }
+      50% { text-shadow: 0 0 25px var(--accent); }
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .profile a {
+      position: relative;
+      cursor: pointer;
+      color: var(--accent);
+      font-weight: bold;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+
+    /* Tooltip */
+    .profile a::after {
+      content: "Clique para ver no Instagram!";
+      position: absolute;
+      bottom: -25px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: #fff;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+      white-space: nowrap;
+    }
+
+    .profile a:hover::after {
+      opacity: 1;
+    }
+
+    .profile img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+      margin-bottom: 10px;
+      object-fit: cover;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .profile img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px var(--accent);
+    }
+
+    .profile p {
+      text-align: center;
+      font-size: 16px;
+    }
+
+    .bio-link {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      transition: background 0.3s;
+    }
+
+    .bio-link:hover {
+      background: var(--hover);
+    }
+
+    .why {
+      background: linear-gradient(135deg,#9b59b6,#2c003e);
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 40px;
+      max-width: 700px;
+      text-align: center;
+    }
+
+    .why h2 {
+      margin-bottom: 15px;
+      color: var(--hover);
+    }
+
+    .why p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Slider */
+    .slider-container {
+      position: relative;
+      max-width: 700px;
+      margin-bottom: 40px;
+    }
+
+    .slides {
+      display: none;
+      width: 100%;
+      border-radius: 15px;
+      border: 3px solid var(--accent);
+      object-fit: cover;
+    }
+
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      width: auto;
+      padding: 12px;
+      color: var(--text);
+      font-weight: bold;
+      font-size: 20px;
+      border-radius: 50%;
+      user-select: none;
+      background: rgba(0,0,0,0.5);
+      transform: translateY(-50%);
+      transition: 0.3s;
+    }
+
+    .prev:hover, .next:hover {
+      background: var(--accent);
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    .contact {
+      margin-top: 10px;
+      background: linear-gradient(135deg,#9b59b6,#2c003e);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      animation: bounce 1.5s infinite;
+    }
+
+    .contact a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Portfólio — Tatuagens do Patrick</h1>
+  <p>Entre em contato e agende sua tatuagem comigo!</p>
+
+  <div class="profile">
+    <a href="https://www.instagram.com/pkcastrotattoo/" target="_blank" class="bio-link">
+      👉 Clique aqui para ver o Instagram do Patrick!
+    </a>
+    <a href="https://www.instagram.com/pkcastrotattoo/" target="_blank">
+      <img src="https://i.imgur.com/9n1qFs0.png" alt="@pkcastrotattoo">
+    </a>
+    <p><strong>Patrick de Castro</strong>, tatuador, 21 anos, Baixada Fluminense, Nova Iguaçu RJ</p>
+  </div>
+
+  <div class="why">
+    <h2>Por que tatuar comigo?</h2>
+    <p>
+      • Maquininha mais silenciosa, ao invés de ser maquininhas de bobina, temos uma maquininha mais tecnológica e suave, para não dar medo no cliente.<br>
+      • Tatua em domicílio, indo até você para o conforto da sua casa.<br>
+      • Preços totalmente acessíveis.<br>
+      • Criação de desenhos personalizados, do jeito que você quiser.
+    </p>
+  </div>
+
+  <div class="slider-container">
+    <img class="slides" src="https://i.imgur.com/DeRJSud.png" alt="Tatuagem 1">
+    <img class="slides" src="https://i.imgur.com/4Wu2RUb.png" alt="Tatuagem 2">
+    <img class="slides" src="https://i.imgur.com/cqMX2O9.png" alt="Tatuagem 3">
+    <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+    <a class="next" onclick="changeSlide(1)">&#10095;</a>
+  </div>
+
+  <div class="contact">
+    <p>📞 <a href="https://wa.me/5522992195867" target="_blank">Faça seu orçamento</a></p>
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    showSlide(slideIndex);
+
+    function changeSlide(n) {
+      showSlide(slideIndex += n);
+    }
+
+    function showSlide(n) {
+      let slides = document.getElementsByClassName("slides");
+      if (n >= slides.length) slideIndex = 0;
+      if (n < 0) slideIndex = slides.length - 1;
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slides[slideIndex].style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
